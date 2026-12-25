@@ -1,0 +1,12 @@
+{
+  "challenge": "17",
+  "rule": "reversal_20_12h_30%",
+  "strategy": "reversal",
+  "capital_fraction": 0.3,
+  "lookback_days": 20,
+  "holding_hours": 12,
+  "news_weight": null,
+  "max_orders_per_second": 5,
+  "stability_passed": true,
+  "history_sha256": "3e16f92ba2e349765a5020cecaf18bcc325baaf563bcb59634f54b782730e75b"
+}

@@ -1,0 +1,2 @@
+match,rule,family,lookback,hold,fraction,start,end,days,bps,delay,hours,sharpe,capped_sr,trades,factor,gross_pnl,cost,equity,net_return,max_drawdown,wins,hit_rate,orders,deferred_ticks,peak_lots,invested_fraction,trained_matches
+4,reversal_10_12h_30%,reversal,10,12,0.3,2024-04-22,2024-12-13,170,2.5,0,2040,1.996112227,1.996112227,22,1,71312.5,3001.721875,1068310.778,0.06831077813,0.03483617628,14,0.6363636364,43,0,4,0.9995098039,3

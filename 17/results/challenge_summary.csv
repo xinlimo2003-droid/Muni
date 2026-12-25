@@ -1,0 +1,2 @@
+challenge,backtest_strategy,backtest_sharpe,live_strategy,live_sharpe,return_pct,trades,score,notes
+17,reversal_20_12h_30%,1.5832,reversal_20_12h_30%,,,,,本地复算约 +13.20% / SR 3.16 / 33 笔。官方成绩待核对
